@@ -2,7 +2,7 @@
 
 **Digitalisierung · Prozessmanagement · KI-Automatisierung**
 
-Ich entwickle Prototypen für betriebliche Abläufe und mache sie mit Testfällen und Browser-Demos nachvollziehbar. Im Abschlussprojekt der Weiterbildung **Digitalisierungsmanager KI bei Skill Sprinters** habe ich eine Content-Pipeline mit menschlicher Freigabe und Produktservice umgesetzt.
+Ich entwickle Werkzeuge und Workflows  für betriebliche Abläufe und mache sie mit Testfällen und Browser-Demos nachvollziehbar. Im Abschlussprojekt der Weiterbildung **Digitalisierungsmanager KI bei Skill Sprinters** habe ich eine Content-Pipeline mit menschlicher Freigabe und Produktservice umgesetzt.
 
 [Portfolio öffnen](https://callmeludii.github.io/automation-showcase/) · [Kontakt für Projektfragen über GitHub](https://github.com/CallmeLudii/CallmeLudii/issues)
 
